@@ -1,10 +1,12 @@
 # BLACK SOULS 百科全书
 
-**[打开在线百科 ↗](https://yuegu7800.github.io/black-souls/)**　·　[选择与后果](https://yuegu7800.github.io/black-souls/#choices)　·　[主线与个人结局](https://yuegu7800.github.io/black-souls/#stories)　·　[白雾条件检查](https://yuegu7800.github.io/black-souls/#mist)　·　[Steam 成就](https://yuegu7800.github.io/black-souls/#achieve)
+**[打开在线百科 ↗](https://yuegu7800.github.io/black-souls/)**　·　[人物志](https://yuegu7800.github.io/black-souls/#people/all)　·　[选择与后果](https://yuegu7800.github.io/black-souls/#choices)　·　[主线与个人结局](https://yuegu7800.github.io/black-souls/#stories)　·　[白雾条件检查](https://yuegu7800.github.io/black-souls/#mist)　·　[Steam 成就](https://yuegu7800.github.io/black-souls/#achieve)
 
 这是一本为 **Steam《BLACK SOULS》一代中文补丁版** 整理的非官方玩家攻略。可以从眼前的一句对白往后查，也可以从想看的结局倒回去，找出该救谁、该在哪一步留档。
 
 我们两次在白雾前选了「自己去触摸」。第一份存档走到了 B，另一份走到了 A。为了弄清差别，我们把沿途的选择、同伴的去向和片尾对在了一起。这里收录了 **4 个主线结局、10 个个人结局和 65 项已实测的 Steam 成就**。
+
+**[人物志 · 93 位人物](https://yuegu7800.github.io/black-souls/#people/all)** 已经可以按人查路线。先看看[青蛙公主的三轮问答](https://yuegu7800.github.io/black-souls/#frog/round1)和[小红帽的母女抉择](https://yuegu7800.github.io/black-souls/#red/family)，也可以直接跳到[古兹的第三次原谅](https://yuegu7800.github.io/black-souls/#person/古兹/3)，或查[维多利亚到底收多少魂](https://yuegu7800.github.io/black-souls/#person/维多利亚/2)。
 
 > **已经在玩中后期？** 点百科顶栏的「初次游玩」，切到「常规攻略」查看后续地区，或选「全知模式」查全部分支。只想查一个结果，可以在阅读提示中选「只看这一页」。浏览器直接打开，无需下载。
 
@@ -40,9 +42,37 @@
 
 ## 如果当时选了另一句呢？
 
-在[选择与后果](https://yuegu7800.github.io/black-souls/#choices)里，可以用问句、选项原文、人物或地点查找。全知模式收录 **258 组问题、650 个回答**。其中 241 个回答有实际选择记录，其余按游戏事件整理。有记录只代表当时选过这一项，同一句话在不同进度下还可能有其他结果。
+在[选择与后果](https://yuegu7800.github.io/black-souls/#choices)里，可以用问句、选项原文、人物或地点查找。全知模式收录 **258 组问题、650 个回答**。其中 **252 个回答**有实际选择记录，其余按游戏事件整理。有记录只代表当时选过这一项，同一句话在不同进度下还可能有其他结果。
 
-从[人物志](https://yuegu7800.github.io/black-souls/#people)也能查到 93 位人物在不同阶段的去向。想追踪某个决定如何改变后续，可以对照[十位人物的地下室分支](https://yuegu7800.github.io/black-souls/#cell)，或在[回想与对白](https://yuegu7800.github.io/black-souls/#memories)里查 97 处回想位置和 15 组对白摘录。尚未确认的场景会标明。
+想追踪某个决定如何改变后续，可以对照[十位人物的地下室分支](https://yuegu7800.github.io/black-souls/#cell)，或在[回想与对白](https://yuegu7800.github.io/black-souls/#memories)里查 97 处回想位置和 15 组对白摘录。尚未确认的场景会标明。
+
+## 从人物的选择查到结局
+
+| 人物志 | 能查什么 |
+| --- | --- |
+| [基础人物 · 71 位](https://yuegu7800.github.io/black-souls/#people/base) | 名字不熟，记得地点或称呼也可以找。看看对方是谁、站在哪里、跟哪件道具或哪场战斗有关。 |
+| [重点人物 · 20 位](https://yuegu7800.github.io/black-souls/#people/focus) | **81 个问题**都能单独收藏和分享。比如[多萝茜的童话和个人结局怎样分档](https://yuegu7800.github.io/black-souls/#person/多萝茜/4)、[米兰达回圣森后去了哪里](https://yuegu7800.github.io/black-souls/#person/米兰达/3)。各题标明实测、事件或分支对照。 |
+| [深度专题 · 2 位](https://yuegu7800.github.io/black-souls/#people/deep) | 沿实走地图找到人物，按原问句挑选回答，比较同一份存档走出的不同结果。两篇合计 34 段实走、111 张实机图。 |
+
+### 小红帽终于找到了母亲，要劝她上前吗？
+
+两次回答后，长椅上都还有人。我们从同一份存档出发，试过休息、步行离开和篝火传送，找到了两条路线真正出现差别的那一步。
+
+[打开小红帽专题](https://yuegu7800.github.io/black-souls/#red)　·　[19 段水路与步行](https://yuegu7800.github.io/black-souls/#red/route)　·　[两笔招募费用](https://yuegu7800.github.io/black-souls/#red/join)　·　[白雾供魂计算](https://yuegu7800.github.io/black-souls/#red/souls)　·　[童话战与成就战](https://yuegu7800.github.io/black-souls/#red/duel/compare)　·　[个人结局与追加](https://yuegu7800.github.io/black-souls/#red/ending)
+
+<details>
+<summary>对照长椅上的变化、只差 1 魂的同行名单和结局信件（含剧透）</summary>
+
+母女都在圣森，且两人都能召唤时，在问答前留档。回答后到篝火，选择「传送」→「圣森」。两次都站在同一个位置，看图里圈出的长椅。
+
+[![同档实测，面谈后长椅空了，无视后伊丽莎白仍在](assets/red-choices.webp)](https://yuegu7800.github.io/black-souls/#red/family/compare)
+
+- **「该去和她面谈」** 会失去伊丽莎白召唤，影响她的个人结局和主线 A。小红帽本人仍能同行。想补拷问女王，可以从[这条路线](https://yuegu7800.github.io/black-souls/#red/family/talk)继续。
+- **「无视她吧」** 会保留两项召唤。答完以后，原地重谈已经无法改口。
+- **只差 1 魂**。从已招募、1 级零经验的小红帽开始，累计供给 287,814 魂时她是 98 级，白雾名单里还没有她。再补 1 魂就到 99 级，名单里有了她。两笔招募费用另算。[按现有等级或供魂数计算](https://yuegu7800.github.io/black-souls/#red/souls)。
+- **逐页读信**。结局正文共 18 页，最后是[六张可以单独放大的信件](https://yuegu7800.github.io/black-souls/#red/letter/13)。可从[正文第一页](https://yuegu7800.github.io/black-souls/#red/letter/1)读起，或直接看[持有戒指时的五页追加](https://yuegu7800.github.io/black-souls/#red/letter/19)。电脑上用左右方向键翻页。
+
+</details>
 
 ### 青蛙公主问你是不是她的王子
 
